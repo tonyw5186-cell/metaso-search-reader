@@ -113,7 +113,7 @@ Add the package as a dependency in the profile's `package.json` and add its name
      METASO_API_KEY: "your-api-key"
    ```
 
-   You can also add the same key under **Settings → Credentials**.
+   You can also add the same key through DSH's credential configuration UI.
 
 3. Saving reloads the store automatically; no restart is needed.
 

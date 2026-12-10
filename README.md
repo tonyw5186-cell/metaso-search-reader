@@ -113,7 +113,7 @@ git clone https://github.com/tonyw5186-cell/metaso-search-reader.git
      METASO_API_KEY: "你的 API Key"
    ```
 
-   也可以在 **Settings → Credentials** 中新增同名 Key，效果相同。
+   也可以在 DSH 的凭据配置界面新增同名 Key，效果相同。
 
 3. 保存后自动重载，无需重启 DSH。
 
