@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "秘塔搜索与网页读取",
+    "description": "连接秘塔远程 MCP，为 Agent 提供网页搜索、网页正文读取、RAG 问答与专题检索工具（mcp__metaso__*）。安装前先在本机 DSH 凭据存储新增 METASO_API_KEY；搜索词、待读取 URL 及请求上下文会发往秘塔，可能消耗账户配额或产生费用；关闭或移除本 bundle 后这些工具不可用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

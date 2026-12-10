@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+.credentials.yaml
+*.local
+
+# Logs and caches
+*.log
+coverage/
+dist/
+.tmp/
+.plugin-manager/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

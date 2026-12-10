@@ -1,0 +1,43 @@
+{
+  "name": "@tonyw5186-cell/metaso-search-reader",
+  "version": "1.0.1",
+  "private": true,
+  "description": "DeepSeek Harness bundle that connects the Metaso (秘塔) remote MCP server for web search, page reading, RAG chat, and topic knowledge-base retrieval.",
+  "type": "module",
+  "license": "MIT",
+  "author": "tonyw5186-cell",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tonyw5186-cell/metaso-search-reader.git"
+  },
+  "homepage": "https://github.com/tonyw5186-cell/metaso-search-reader#readme",
+  "bugs": {
+    "url": "https://github.com/tonyw5186-cell/metaso-search-reader/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-bundle",
+    "mcp",
+    "metaso",
+    "web-search",
+    "web-reader"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

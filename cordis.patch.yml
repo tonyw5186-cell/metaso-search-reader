@@ -1,0 +1,14 @@
+- insert:
+    - id: mcp-metaso
+      name: '@deepseek-ai/dsh-mcp-client'
+      inject:
+        - credentials
+      config:
+        serverName: metaso
+        transport: streamable-http
+        url: https://metaso.cn/api/mcp
+        headers:
+          Authorization: 'Bearer ${credential:METASO_API_KEY}'
+        expandTemplates: true
+        startupTimeoutMs: 20000
+        failOnStartupError: false

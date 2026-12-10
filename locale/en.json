@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Metaso search and page reading",
+    "description": "Connects the Metaso remote MCP server so the agent can search the web, read page text, ask RAG questions, and search topic knowledge bases (mcp__metaso__* tools). Add METASO_API_KEY to DSH's local credential store before use. Search queries, requested URLs, and request context are sent to Metaso and may consume quota or incur charges; disabling or removing this bundle removes the tools.",
+    "detail": "docs/DETAIL.md"
+  }
+}

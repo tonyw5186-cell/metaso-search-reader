@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Metaso search results feed a page reader">
+  <rect x="24" y="24" width="592" height="252" rx="24" fill="#f7f9fc" stroke="#dbe3ee" stroke-width="1.5"/>
+
+  <rect x="56" y="56" width="228" height="188" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="1.5"/>
+  <rect x="76" y="78" width="140" height="20" rx="10" fill="#eef2f7"/>
+  <circle cx="196" cy="88" r="9" fill="none" stroke="#3d5a7a" stroke-width="3"/>
+  <path d="m203 95 9 9" fill="none" stroke="#3d5a7a" stroke-width="3" stroke-linecap="round"/>
+  <rect x="76" y="120" width="184" height="10" rx="5" fill="#e2e9f2"/>
+  <rect x="76" y="142" width="150" height="10" rx="5" fill="#cfe3e0"/>
+  <rect x="236" y="142" width="24" height="10" rx="5" fill="#e2e9f2"/>
+  <rect x="76" y="164" width="170" height="10" rx="5" fill="#e2e9f2"/>
+  <rect x="76" y="186" width="120" height="10" rx="5" fill="#e2e9f2"/>
+  <circle cx="76" cy="212" r="4" fill="#3f8b86"/>
+  <rect x="86" y="208" width="54" height="8" rx="4" fill="#cfe3e0"/>
+
+  <path d="M300 150h32" fill="none" stroke="#8aa0b8" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 9"/>
+  <path d="m326 142 9 8-9 8" fill="none" stroke="#8aa0b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="356" y="56" width="228" height="188" rx="16" fill="#ffffff" stroke="#ccd8e6" stroke-width="1.5"/>
+  <rect x="380" y="80" width="110" height="14" rx="7" fill="#3d5a7a"/>
+  <rect x="380" y="110" width="180" height="8" rx="4" fill="#e2e9f2"/>
+  <rect x="380" y="126" width="156" height="8" rx="4" fill="#e2e9f2"/>
+  <rect x="380" y="142" width="172" height="8" rx="4" fill="#e2e9f2"/>
+  <rect x="380" y="164" width="180" height="30" rx="9" fill="#e8f3f1" stroke="#b9d7d3" stroke-width="1.5"/>
+  <rect x="392" y="173" width="140" height="6" rx="3" fill="#7fb6b0"/>
+  <rect x="392" y="184" width="98" height="6" rx="3" fill="#a9cdc8"/>
+  <rect x="380" y="208" width="120" height="8" rx="4" fill="#e2e9f2"/>
+  <path d="M544 80h14v20l-7-5-7 5z" fill="#3f8b86" opacity="0.9"/>
+</svg>
